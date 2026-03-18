@@ -1,0 +1,13 @@
+*.o
+build/
+*.elf
+*.bin
+*.iso
+zexisos.iso
+kernel.elf
+*.log
+*.tmp
+.vscode/
+.idea/
+*.swp
+.DS_Store
