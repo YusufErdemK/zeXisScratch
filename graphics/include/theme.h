@@ -1,0 +1,70 @@
+#pragma once
+
+#include <stdint.h>
+
+/* ZeXis OS - macOS San Francisco Inspired Theme */
+
+/* Menu Bar */
+#define THEME_MENU_BAR        0xFFF6F6F6u
+#define THEME_MENU_BAR_BORDER 0xFFE5E5E5u
+#define THEME_MENU_TEXT       0xFF000000u
+#define THEME_MENU_TEXT_DIM   0xFF999999u
+
+/* Desktop */
+#define THEME_DESKTOP_TOP     0xFFEBEBEBu
+#define THEME_DESKTOP_BOTTOM  0xFFD9D9D9u
+
+/* Dock */
+#define THEME_DOCK_BG         0xE8F6F6F6u
+#define THEME_DOCK_BORDER     0x44000000u
+#define THEME_DOCK_ICON_BG    0x55FFFFFFu
+#define THEME_DOCK_SEPARATOR  0x33000000u
+
+/* Window Chrome */
+#define THEME_WINDOW_BG       0xFFF6F6F6u
+#define THEME_WINDOW_TITLE    0xFFEBEBEBu
+#define THEME_WINDOW_TITLE_TEXT 0xFF000000u
+#define THEME_WINDOW_BORDER   0xFFD9D9D9u
+#define THEME_WINDOW_SHADOW   0x15000000u
+
+/* Traffic Lights */
+#define THEME_BTN_CLOSE       0xFFED6158u
+#define THEME_BTN_CLOSE_HOVER 0xFFFB5A4Fu
+#define THEME_BTN_MIN         0xFFFEC02Du
+#define THEME_BTN_MIN_HOVER   0xFFFFD54Fu
+#define THEME_BTN_MAX         0xFF28CA42u
+#define THEME_BTN_MAX_HOVER   0xFF5FD96Bu
+
+/* Text */
+#define THEME_TEXT_PRIMARY    0xFF000000u
+#define THEME_TEXT_SECONDARY  0xFF333333u
+#define THEME_TEXT_TERTIARY   0xFF666666u
+#define THEME_TEXT_MUTED      0xFF999999u
+#define THEME_TEXT_PLACEHOLDER 0xFFCCCCCCu
+
+/* UI Elements */
+#define THEME_ACCENT          0xFF007AFFu
+#define THEME_ACCENT_HOVER    0xFF5AC8FAu
+#define THEME_BUTTON_BG       0xFFE5E5E5u
+#define THEME_BUTTON_BG_HOVER 0xFFD9D9D9u
+#define THEME_BUTTON_BG_PRESS 0xFFCCCCCCu
+#define THEME_INPUT_BG        0xFFFEFEFEu
+#define THEME_INPUT_BORDER    0xFFD9D9D9u
+#define THEME_DIVIDER         0xFFEBEBEBu
+
+/* Terminal */
+#define THEME_TERM_BG         0xFF1E1E1Eu
+#define THEME_TERM_FG         0xFFEBEBEBu
+#define THEME_TERM_CURSOR     0xFFEBEBEBu
+#define TERM_CURSOR_BLINK_MS  500
+
+/* Calculator */
+#define THEME_CALC_NUM_BG     0xFFFEFEFEu
+#define THEME_CALC_OP_BG      0xFF007AFFu
+#define THEME_CALC_OP_TEXT    0xFFFFFFFFu
+
+/* Status & Notifications */
+#define THEME_SUCCESS         0xFF28CA42u
+#define THEME_WARNING         0xFFFFB81Cu
+#define THEME_ERROR           0xFFFF3B30u
+#define THEME_INFO            0xFF007AFFu
